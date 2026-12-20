@@ -39,15 +39,13 @@ def summarize_transcript(transcript: str) -> str:
     final_prompt_template = ChatPromptTemplate.from_messages(
         [
             ("system", "You are an expert summarizer. Please combine the following summaries into a single, coherent summary that captures the essence of the original transcript."),
-            ("user", "{summaries}")
+            ("user", "{text}")
         ]
     )
 
-    final_chain = (
-        RunnablePassthrough() | RunnableLambda(lambda x: {"text": x}) | final_prompt_template | llm | StrOutputParser()
-    )
+    final_chain = final_prompt_template | llm | StrOutputParser()
 
-    return final_chain.invoke(final_summary)
+    return final_chain.invoke({"text": final_summary})
 
 def generate_title(transcript: str) -> str:
     llm = get_llm()
