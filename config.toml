@@ -1,0 +1,32 @@
+[theme]
+base = "light"
+primaryColor = "#3A322C"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F1E8"
+textColor = "#141414"
+font = "sans serif"
+baseRadius = "none"
+buttonRadius = "none"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#3A322C"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F1E8"
+textColor = "#141414"
+
+[theme.dark]
+primaryColor = "#3A322C"
+backgroundColor = "#141414"
+secondaryBackgroundColor = "#1F1D1B"
+textColor = "#F5F1E8"
+
+[server]
+maxUploadSize = 500
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

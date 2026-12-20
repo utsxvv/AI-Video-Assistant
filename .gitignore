@@ -34,3 +34,5 @@ models/
 
 # Logs
 *.log
+
+vector_db/
