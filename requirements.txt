@@ -1,32 +1,18 @@
 yt-dlp
 pydub
-ffmpeg-python
 
-openai-whisper
-torch
-torchaudio
+faster-whisper
 
-deep-translator
-
-langchain
 langchain-core
 langchain-community
+langchain-text-splitters
 langchain-groq
 
+langchain-chroma
 chromadb
 sentence-transformers
-langchain-huggingface
-huggingface-hub
-tiktoken
 
 streamlit
-streamlit-extras
 watchdog
 
-reportlab
-fpdf2
-
 python-dotenv
-numpy
-tqdm
-requests
