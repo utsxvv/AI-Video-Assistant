@@ -1,4 +1,4 @@
-# ✦ VidNote — AI Video Assistant
+# VidNote — AI Video Assistant
 
 ## 📌 About
 
